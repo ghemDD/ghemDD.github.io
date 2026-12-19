@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkySpector &mdash; Na&euml;l Ouerghemi</title>
+<meta name="description" content="SkySpector: Query-Centric Multi-Positive Retrieval for Earth Observation &mdash; research by Na&euml;l Ouerghemi, EPFL.">
+<link rel="canonical" href="https://ghemdd.github.io/skyspector/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Na&euml;l Ouerghemi">
+<meta property="og:title" content="SkySpector &mdash; Na&euml;l Ouerghemi">
+<meta property="og:description" content="SkySpector: Query-Centric Multi-Positive Retrieval for Earth Observation &mdash; research by Na&euml;l Ouerghemi, EPFL.">
+<meta property="og:url" content="https://ghemdd.github.io/skyspector/">
+<meta property="og:image" content="https://ghemdd.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../icon.svg">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="stylesheet" href="../style.css?v=20">
+<script src="../theme.js?v=2"></script>
+</head>
+<body class="project">
+<canvas id="px" aria-hidden="true" style="--px-zoom:1.45; --px-at:32% 12%"></canvas>
+<main>
+  <button id="theme-toggle" class="theme-toggle" type="button">☾</button>
+  <a class="back" href="../" aria-label="Home" title="Home"><svg class="home" width="18" height="16" viewBox="0 0 18 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><rect x="8" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="8" y="2" width="2" height="2"/><rect x="10" y="2" width="2" height="2"/><rect x="4" y="4" width="2" height="2"/><rect x="6" y="4" width="2" height="2"/><rect x="8" y="4" width="2" height="2"/><rect x="10" y="4" width="2" height="2"/><rect x="12" y="4" width="2" height="2"/><rect x="2" y="6" width="2" height="2"/><rect x="4" y="6" width="2" height="2"/><rect x="6" y="6" width="2" height="2"/><rect x="8" y="6" width="2" height="2"/><rect x="10" y="6" width="2" height="2"/><rect x="12" y="6" width="2" height="2"/><rect x="14" y="6" width="2" height="2"/><rect x="0" y="8" width="2" height="2"/><rect x="2" y="8" width="2" height="2"/><rect x="4" y="8" width="2" height="2"/><rect x="6" y="8" width="2" height="2"/><rect x="8" y="8" width="2" height="2"/><rect x="10" y="8" width="2" height="2"/><rect x="12" y="8" width="2" height="2"/><rect x="14" y="8" width="2" height="2"/><rect x="16" y="8" width="2" height="2"/><rect x="2" y="10" width="2" height="2"/><rect x="4" y="10" width="2" height="2"/><rect x="6" y="10" width="2" height="2"/><rect x="8" y="10" width="2" height="2"/><rect x="10" y="10" width="2" height="2"/><rect x="12" y="10" width="2" height="2"/><rect x="14" y="10" width="2" height="2"/><rect x="2" y="12" width="2" height="2"/><rect x="4" y="12" width="2" height="2"/><rect x="6" y="12" width="2" height="2"/><rect x="10" y="12" width="2" height="2"/><rect x="12" y="12" width="2" height="2"/><rect x="14" y="12" width="2" height="2"/><rect x="2" y="14" width="2" height="2"/><rect x="4" y="14" width="2" height="2"/><rect x="6" y="14" width="2" height="2"/><rect x="10" y="14" width="2" height="2"/><rect x="12" y="14" width="2" height="2"/><rect x="14" y="14" width="2" height="2"/></svg></a>
+  <section class="panel">
+    <h1 data-outline="Overview">SkySpector: Query-Centric Multi-Positive Retrieval for Earth Observation</h1>
+    <div class="pmeta"><strong>Oral</strong>, TerraBytes II Workshop at ECCV 2026 &middot; <strong>Oral</strong>, 2nd ESA&ndash;NASA Workshop on AI Foundation Models for Earth Observation &middot; Extended manuscript in preparation</div>
+    <div class="pmeta"><span class="authors"><strong>N. Ouerghemi</strong>, C. Tomoiaga, T. Laugel, M. Detyniecki</span></div>
+    <div class="links" style="margin-top:0.75rem"><a href="https://openreview.net/pdf?id=xpxFsK3pcN" target="_blank" rel="noopener noreferrer">PDF</a></div>
+    <img class="hero" src="../figs/skyspector.png" alt="SkySpector retrieval example">
+    <article>
+  <section>
+  <h2>Summary</h2>
+  <p><strong>SkySpector</strong> is the first multi-positive, query-centric text-to-image retrieval benchmark for Earth
+  observation: 412 analyst-style queries with human-verified relevance labels over a shared pool of 972 images,
+  stratified by semantic level (scene, region, instance) and tagged with six visual phenomena. Built during a research
+  internship at AXA.</p>
+  </section>
+  <section>
+  <h2>Key findings</h2>
+  <ul class="findings">
+  <li>Across <strong>16 general-purpose and remote-sensing VLMs</strong>, model rankings that are stable on caption
+  benchmarks (Kendall&rsquo;s &tau; &ge; 0.72) <strong>collapse under analyst-style queries</strong> (&tau; = 0.13), with
+  the largest drops on relation, count, and layout queries.</li>
+  <li>MLLMs used as training-free rerankers recover <strong>+13.9 NDCG@10</strong> over the best first-stage retrieval
+  score, implicating single-vector compression as a key retrieval bottleneck.</li>
+  </ul>
+  </section>
+    </article>
+  </section>
+
+</main>
+<script src="../px/scene.js?v=8"></script>
+<script src="../outline.js?v=1"></script>
+</body>
+</html>

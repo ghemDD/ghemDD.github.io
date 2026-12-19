@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planes, Not A380 &mdash; Na&euml;l Ouerghemi</title>
+<meta name="description" content="Planes, Not A380: How Prompting, Context, and Granularity Shape VLM Performance in Aerial Imagery &mdash; research by Na&euml;l Ouerghemi, EPFL.">
+<link rel="canonical" href="https://ghemdd.github.io/planes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Na&euml;l Ouerghemi">
+<meta property="og:title" content="Planes, Not A380 &mdash; Na&euml;l Ouerghemi">
+<meta property="og:description" content="Planes, Not A380: How Prompting, Context, and Granularity Shape VLM Performance in Aerial Imagery &mdash; research by Na&euml;l Ouerghemi, EPFL.">
+<meta property="og:url" content="https://ghemdd.github.io/planes/">
+<meta property="og:image" content="https://ghemdd.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../icon.svg">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="stylesheet" href="../style.css?v=20">
+<script src="../theme.js?v=2"></script>
+</head>
+<body class="project">
+<canvas id="px" aria-hidden="true" style="--px-zoom:1.45; --px-at:42% 88%"></canvas>
+<main>
+  <button id="theme-toggle" class="theme-toggle" type="button">☾</button>
+  <a class="back" href="../" aria-label="Home" title="Home"><svg class="home" width="18" height="16" viewBox="0 0 18 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><rect x="8" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="8" y="2" width="2" height="2"/><rect x="10" y="2" width="2" height="2"/><rect x="4" y="4" width="2" height="2"/><rect x="6" y="4" width="2" height="2"/><rect x="8" y="4" width="2" height="2"/><rect x="10" y="4" width="2" height="2"/><rect x="12" y="4" width="2" height="2"/><rect x="2" y="6" width="2" height="2"/><rect x="4" y="6" width="2" height="2"/><rect x="6" y="6" width="2" height="2"/><rect x="8" y="6" width="2" height="2"/><rect x="10" y="6" width="2" height="2"/><rect x="12" y="6" width="2" height="2"/><rect x="14" y="6" width="2" height="2"/><rect x="0" y="8" width="2" height="2"/><rect x="2" y="8" width="2" height="2"/><rect x="4" y="8" width="2" height="2"/><rect x="6" y="8" width="2" height="2"/><rect x="8" y="8" width="2" height="2"/><rect x="10" y="8" width="2" height="2"/><rect x="12" y="8" width="2" height="2"/><rect x="14" y="8" width="2" height="2"/><rect x="16" y="8" width="2" height="2"/><rect x="2" y="10" width="2" height="2"/><rect x="4" y="10" width="2" height="2"/><rect x="6" y="10" width="2" height="2"/><rect x="8" y="10" width="2" height="2"/><rect x="10" y="10" width="2" height="2"/><rect x="12" y="10" width="2" height="2"/><rect x="14" y="10" width="2" height="2"/><rect x="2" y="12" width="2" height="2"/><rect x="4" y="12" width="2" height="2"/><rect x="6" y="12" width="2" height="2"/><rect x="10" y="12" width="2" height="2"/><rect x="12" y="12" width="2" height="2"/><rect x="14" y="12" width="2" height="2"/><rect x="2" y="14" width="2" height="2"/><rect x="4" y="14" width="2" height="2"/><rect x="6" y="14" width="2" height="2"/><rect x="10" y="14" width="2" height="2"/><rect x="12" y="14" width="2" height="2"/><rect x="14" y="14" width="2" height="2"/></svg></a>
+  <section class="panel">
+    <h1 data-outline="Overview">Planes, Not A380: How Prompting, Context, and Granularity Shape VLM Performance in Aerial Imagery</h1>
+    <div class="pmeta"><strong>JSTARS</strong> &middot; IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</div>
+    <div class="pmeta"><span class="authors"><strong>N. Ouerghemi</strong>, C. Tomoiaga, M. Detyniecki</span></div>
+  
+    <img class="hero" src="../figs/planes.png" alt="Referring object classification protocol">
+    <article>
+  <section>
+  <h2>Summary</h2>
+  <p>A systematic study of how 9 VLMs&mdash;frontier MLLMs and contrastive vision encoders&mdash;handle referring object
+  classification across 3 aerial datasets (iSAID, DIOR, FAIR1M) under open- and closed-world answer spaces. Built during
+  a research internship at AXA.</p>
+  </section>
+  <section>
+  <h2>Key findings</h2>
+  <ul class="findings">
+  <li>Models handle coarse categories well but <strong>collapse on fine-grained distinctions</strong> (e.g., specific
+  aircraft types).</li>
+  <li><strong>Coarse visual prompts</strong> that preserve scene context (oriented boxes, circles) outperform fine-grained
+  prompts (contours, reverse masks), while neighboring-object context is a double-edged sword: boosting accuracy when
+  relevant, hurting in cluttered scenes.</li>
+  <li>VLMs behave as <strong>multimodal in-context learners</strong>: same-category context examples drive fine-grained
+  accuracy, with performance collapsing when they are removed (0.372 &rarr; 0.040 on FAIR1M).</li>
+  </ul>
+  </section>
+    </article>
+  </section>
+
+</main>
+<script src="../px/scene.js?v=8"></script>
+<script src="../outline.js?v=1"></script>
+</body>
+</html>

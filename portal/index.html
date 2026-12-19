@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PORTAL &mdash; Na&euml;l Ouerghemi</title>
+<meta name="description" content="PORTAL: Rethinking Projector Training in Multimodal LLMs &mdash; research by Na&euml;l Ouerghemi, EPFL.">
+<link rel="canonical" href="https://ghemdd.github.io/portal/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Na&euml;l Ouerghemi">
+<meta property="og:title" content="PORTAL &mdash; Na&euml;l Ouerghemi">
+<meta property="og:description" content="PORTAL: Rethinking Projector Training in Multimodal LLMs &mdash; research by Na&euml;l Ouerghemi, EPFL.">
+<meta property="og:url" content="https://ghemdd.github.io/portal/">
+<meta property="og:image" content="https://ghemdd.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../icon.svg">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="stylesheet" href="../style.css?v=20">
+<script src="../theme.js?v=2"></script>
+</head>
+<body class="project">
+<canvas id="px" aria-hidden="true" style="--px-zoom:1.45; --px-at:85% 32%"></canvas>
+<main>
+  <button id="theme-toggle" class="theme-toggle" type="button">☾</button>
+  <a class="back" href="../" aria-label="Home" title="Home"><svg class="home" width="18" height="16" viewBox="0 0 18 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><rect x="8" y="0" width="2" height="2"/><rect x="6" y="2" width="2" height="2"/><rect x="8" y="2" width="2" height="2"/><rect x="10" y="2" width="2" height="2"/><rect x="4" y="4" width="2" height="2"/><rect x="6" y="4" width="2" height="2"/><rect x="8" y="4" width="2" height="2"/><rect x="10" y="4" width="2" height="2"/><rect x="12" y="4" width="2" height="2"/><rect x="2" y="6" width="2" height="2"/><rect x="4" y="6" width="2" height="2"/><rect x="6" y="6" width="2" height="2"/><rect x="8" y="6" width="2" height="2"/><rect x="10" y="6" width="2" height="2"/><rect x="12" y="6" width="2" height="2"/><rect x="14" y="6" width="2" height="2"/><rect x="0" y="8" width="2" height="2"/><rect x="2" y="8" width="2" height="2"/><rect x="4" y="8" width="2" height="2"/><rect x="6" y="8" width="2" height="2"/><rect x="8" y="8" width="2" height="2"/><rect x="10" y="8" width="2" height="2"/><rect x="12" y="8" width="2" height="2"/><rect x="14" y="8" width="2" height="2"/><rect x="16" y="8" width="2" height="2"/><rect x="2" y="10" width="2" height="2"/><rect x="4" y="10" width="2" height="2"/><rect x="6" y="10" width="2" height="2"/><rect x="8" y="10" width="2" height="2"/><rect x="10" y="10" width="2" height="2"/><rect x="12" y="10" width="2" height="2"/><rect x="14" y="10" width="2" height="2"/><rect x="2" y="12" width="2" height="2"/><rect x="4" y="12" width="2" height="2"/><rect x="6" y="12" width="2" height="2"/><rect x="10" y="12" width="2" height="2"/><rect x="12" y="12" width="2" height="2"/><rect x="14" y="12" width="2" height="2"/><rect x="2" y="14" width="2" height="2"/><rect x="4" y="14" width="2" height="2"/><rect x="6" y="14" width="2" height="2"/><rect x="10" y="14" width="2" height="2"/><rect x="12" y="14" width="2" height="2"/><rect x="14" y="14" width="2" height="2"/></svg></a>
+  <section class="panel">
+    <h1 data-outline="Overview">PORTAL: Rethinking Projector Training in Multimodal LLMs</h1>
+    <div class="pmeta"><strong>NeurIPS 2026</strong></div>
+    <div class="pmeta"><span class="authors">F. Gr&ouml;ger*, <strong>N. Ouerghemi</strong>*, S. Wen*, M. Brbi&#263; &nbsp;<span style="color:var(--faint)">(*equal contribution)</span></span></div>
+    <div class="links" style="margin-top:0.75rem"><a href="https://brbiclab.epfl.ch/projects/portal/" target="_blank" rel="noopener noreferrer">Website</a>
+      <a href="https://arxiv.org/abs/2610.18598" target="_blank" rel="noopener noreferrer">arXiv</a>
+      <a href="https://github.com/mlbio-epfl/PORTAL" target="_blank" rel="noopener noreferrer">Code</a></div>
+    <video class="hero" controls preload="none" playsinline poster="../figs/portal_talk_poster.jpg" aria-label="NeurIPS 2026 talk: Rethinking Projector Training in Multimodal LLMs"><source src="../figs/portal_talk.mp4" type="video/mp4"><img class="hero" src="../figs/portal.png" alt="NeurIPS 2026 talk: Rethinking Projector Training in Multimodal LLMs"></video>
+    <article>
+  <section>
+  <h2>Summary</h2>
+  <p>Projector alignment&mdash;the standard first stage of multimodal LLM training&mdash;turns out to be a coarse
+  operation with a broad solution space: 10&ndash;20% of the standard 558k image-caption corpus recovers most downstream
+  gains, and projectors trained on different datasets can be linearly interpolated while preserving performance.</p>
+  <p><strong>PORTAL</strong> takes this observation to its limit: a <strong>training-free, closed-form projector</strong>
+  built via optimal transport between the vision and LLM feature distributions&mdash;no paired data, no gradient
+  steps&mdash;with a proof that second-order moment matching preserves pairwise cosine dispersion at the attention input.</p>
+  </section>
+  <section>
+  <h2>Key findings</h2>
+  <ul class="findings">
+  <li>Matches the 558k-trained alignment pipeline across <strong>6 LLM backbones</strong>, 2 vision encoders, and 16
+  benchmarks (within 1.6 average points, exceeding it in 3 of 7 settings).</li>
+  <li>As a warm start, it matches the trained baseline using <strong>135&times; less training compute</strong>.</li>
+  </ul>
+  </section>
+    </article>
+  </section>
+
+</main>
+<script src="../px/scene.js?v=8"></script>
+<script src="../outline.js?v=1"></script>
+<script src="../player.js?v=1"></script>
+</body>
+</html>
